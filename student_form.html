@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+                table {
+            border: 2px solid black;
+            border-collapse: collapse;
+            width: 400px;
+            margin-bottom: 30px;
+            background-color: aliceblue;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            width: 130px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        body{
+            background-color : rgb(90, 82, 230);
+            text-align: center;
+        }
+
+        #del-btn{
+            background-color: red;
+        }
+    </style>
+    <script src="student_form.js" defer></script>
+</head>
+<body>
+    <h1>STUDENT FORM</h1>
+    <table>
+        <tr>
+            <th><label for="name">Name</label></th>
+            <td><input type="text" id="name"></td>
+        </tr>
+        <tr>
+            <th><label for="age">Age</label></th>
+            <td><input type="text" id="age"></td>
+        </tr>
+        <tr>
+            <th><label for="gender">Gender</label></th>
+            <td><input type="text" id="gender"></td>
+        </tr>
+        <tr>
+            <th><label for="course">Course</label></th>
+            <td><select name="course" id="course">
+                <option value="javascript">JavaScript</option>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+            </select></td>
+        </tr>
+        <tr>
+            <th>E-mail</th>
+            <td><input type="text" id="e-mail"></td>
+        </tr>
+        <tr style="width: 100%;">
+            <td><button id="res" onclick="save_data()">Save</button></td>
+        </tr>
+    </table>
+
+    <table>
+        <tr>
+            <th>NAME</th>
+            <th>AGE</th>
+            <th>COURSE</th>
+            <th>GENDER</th>
+            <th>EMAIL</th>
+            <th>ACTION</th>
+        </tr>
+    </table>
+</body>
+</html>
